@@ -1,0 +1,21 @@
+{
+  "name": "textdistance",
+  "package": "textdistance",
+  "version": "1.0.0",
+  "title": "مكتبة textdistance — تشابه النصوص للغة APL",
+  "description": "قياس التشابه والمسافة بين النصوص بخوارزميات جاهزة.",
+  "entry": "textdistance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textdistance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textdistance",
+    "textdistance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textdistance"
+}
